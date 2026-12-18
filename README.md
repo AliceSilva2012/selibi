@@ -14,9 +14,6 @@
 
 O **Blog Selibi** é uma aplicação front-end criada como projeto escolar para homenagear a escritora brasileira **Thalita Rebouças**. O site apresenta uma navegação fluida (*smooth scroll*) por diversas seções que documentam a carreira da autora, suas principais coleções literárias e o impacto de suas obras no cinema.
 
-> [!NOTE]
-> Todo o projeto foi construído **apenas com HTML5 e CSS3 puros** (sem JavaScript), explorando animações contínuas, layout responsivo e efeitos visuais modernos diretamente no estilo.
-
 ---
 
 ## ✨ Funcionalidades
@@ -41,7 +38,7 @@ O **Blog Selibi** é uma aplicação front-end criada como projeto escolar para 
 
 ## 🌎 Teste no seu navegador
 
-- **🔗 Blog Selibi 2026:** [Acessar o site publicado](https://alicesilva2012.github.io/selibi/)
+- **🔗 Blog Selibi 2026:** [TESTE MEU PROJETO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/selibi/)
 
 ---
 
