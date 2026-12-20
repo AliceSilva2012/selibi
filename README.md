@@ -94,3 +94,9 @@ graph TD
 Este projeto é autoral e está sob **Todos os direitos reservados** (`All rights reserved`). O código-fonte, os textos, a identidade visual e, especialmente, as **imagens da equipe** não podem ser copiados, modificados ou reutilizados sem autorização prévia dos autores.
 
 Consulte o arquivo [LICENSE](./LICENSE) para mais detalhes.
+
+---
+
+<div align="center">
+  <p>Gostou? Deixa uma estrela no repositório! ⭐️</p>
+</div>
