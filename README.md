@@ -26,6 +26,15 @@ O **Blog Selibi** é uma aplicação front-end criada como projeto escolar para 
 
 ---
 
+## 👥 Equipe e Privacidade
+
+As fotografias dos integrantes da equipe foram removidas deste repositório para preservar a privacidade e a segurança de alunos menores de idade. 
+
+Este projeto foi desenvolvido exclusivamente para fins educacionais, como parte de um trabalho escolar.
+
+
+---
+
 ## ✨ Funcionalidades
 
 - **Carrossel Animado:** Exibição dinâmica em loop infinito das capas dos livros usando `@keyframes`.
