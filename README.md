@@ -17,6 +17,15 @@ O **Blog Selibi** é uma aplicação front-end criada como projeto escolar para 
 
 ---
 
+## 🌎 Teste no seu navegador
+
+- **🔗 Blog Selibi 2026:** [TESTE MEU PROJETO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/selibi/)
+
+> [!TIP]
+> Quer rodar na sua máquina? Veja o passo a passo na seção [Como Executar o Projeto Localmente](#-como-executar-o-projeto-localmente) abaixo.
+
+---
+
 ## ✨ Funcionalidades
 
 - **Carrossel Animado:** Exibição dinâmica em loop infinito das capas dos livros usando `@keyframes`.
@@ -34,12 +43,6 @@ O **Blog Selibi** é uma aplicação front-end criada como projeto escolar para 
   - Layouts construídos com **Flexbox** e **CSS Grid**.
   - Efeitos visuais avançados (`box-shadow`, `backdrop-filter`, `transform`).
   - Animações contínuas (`@keyframes`) e transições suaves (`transition: 0.3s ease`).
-
----
-
-## 🌎 Teste no seu navegador
-
-- **🔗 Blog Selibi 2026:** [TESTE MEU PROJETO NO SEU NAVEGADOR!](https://alicesilva2012.github.io/selibi/)
 
 ---
 
